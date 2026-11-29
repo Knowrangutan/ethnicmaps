@@ -1,0 +1,1010 @@
+{
+ "Abzelilovsky District": {
+  "population": 45300,
+  "ethnics": {
+   "Bashkirs": 41209,
+   "Tatars (without Kryashens)": 479,
+   "Kryashens": 0,
+   "Russians": 3115,
+   "Chuvashes": 21,
+   "Udmurts": 11,
+   "Maris": 15,
+   "Mordvins": 18,
+   "Others": 293,
+   "Not specified": 139
+  },
+  "majority": {"Bashkirs": 41209}
+ },
+ "Alsheyevsky District": {
+  "population": 36799,
+  "ethnics": {
+   "Bashkirs": 14717,
+   "Tatars (without Kryashens)": 10717,
+   "Kryashens": 0,
+   "Russians": 9588,
+   "Chuvashes": 412,
+   "Udmurts": 6,
+   "Maris": 22,
+   "Mordvins": 51,
+   "Others": 1133,
+   "Not specified": 153
+  },
+  "majority": {"Bashkirs": 14717}
+ },
+ "Arkhangelsky District": {
+  "population": 17179,
+  "ethnics": {
+   "Bashkirs": 8108,
+   "Tatars (without Kryashens)": 1434,
+   "Kryashens": 0,
+   "Russians": 6796,
+   "Chuvashes": 285,
+   "Udmurts": 0,
+   "Maris": 10,
+   "Mordvins": 4,
+   "Others": 359,
+   "Not specified": 183
+  },
+  "majority": {"Bashkirs": 8108}
+ },
+ "Askinsky District": {
+  "population": 18235,
+  "ethnics": {
+   "Bashkirs": 13256,
+   "Tatars (without Kryashens)": 2770,
+   "Kryashens": 0,
+   "Russians": 1965,
+   "Chuvashes": 12,
+   "Udmurts": 17,
+   "Maris": 62,
+   "Mordvins": 0,
+   "Others": 94,
+   "Not specified": 59
+  },
+  "majority": {"Bashkirs": 13256}
+ },
+ "Aurgazinsky District": {
+  "population": 31446,
+  "ethnics": {
+   "Bashkirs": 6421,
+   "Tatars (without Kryashens)": 12726,
+   "Kryashens": 0,
+   "Russians": 2620,
+   "Chuvashes": 8450,
+   "Udmurts": 5,
+   "Maris": 18,
+   "Mordvins": 361,
+   "Others": 489,
+   "Not specified": 356
+  },
+  "majority": {"Tatars (without Kryashens)": 12726}
+ },
+ "Baymaksky District": {
+  "population": 54946,
+  "ethnics": {
+   "Bashkirs": 48169,
+   "Tatars (without Kryashens)": 894,
+   "Kryashens": 0,
+   "Russians": 5398,
+   "Chuvashes": 40,
+   "Udmurts": 4,
+   "Maris": 12,
+   "Mordvins": 13,
+   "Others": 323,
+   "Not specified": 93
+  },
+  "majority": {"Bashkirs": 48169}
+ },
+ "Bakalinsky District": {
+  "population": 25682,
+  "ethnics": {
+   "Bashkirs": 4527,
+   "Tatars (without Kryashens)": 9746,
+   "Kryashens": 3461,
+   "Russians": 6076,
+   "Chuvashes": 710,
+   "Udmurts": 6,
+   "Maris": 711,
+   "Mordvins": 92,
+   "Others": 267,
+   "Not specified": 86
+  },
+  "majority": {"Tatars (without Kryashens)": 9746}
+ },
+ "Baltachevsky District": {
+  "population": 18594,
+  "ethnics": {
+   "Bashkirs": 9590,
+   "Tatars (without Kryashens)": 6466,
+   "Kryashens": 0,
+   "Russians": 466,
+   "Chuvashes": 0,
+   "Udmurts": 249,
+   "Maris": 1721,
+   "Mordvins": 0,
+   "Others": 61,
+   "Not specified": 41
+  },
+  "majority": {"Bashkirs": 9590}
+ },
+ "Belebeyevsky District": {
+  "population": 96731,
+  "ethnics": {
+   "Bashkirs": 11265,
+   "Tatars (without Kryashens)": 22294,
+   "Kryashens": 0,
+   "Russians": 46012,
+   "Chuvashes": 11573,
+   "Udmurts": 148,
+   "Maris": 739,
+   "Mordvins": 1102,
+   "Others": 2583,
+   "Not specified": 1015
+  },
+  "majority": {"Russians": 46012}
+ },
+ "Belokataysky District": {
+  "population": 17992,
+  "ethnics": {
+   "Bashkirs": 8479,
+   "Tatars (without Kryashens)": 537,
+   "Kryashens": 0,
+   "Russians": 8750,
+   "Chuvashes": 16,
+   "Udmurts": 7,
+   "Maris": 7,
+   "Mordvins": 7,
+   "Others": 148,
+   "Not specified": 41
+  },
+  "majority": {"Russians": 8750}
+ },
+ "Beloretsky District": {
+  "population": 99074,
+  "ethnics": {
+   "Bashkirs": 33674,
+   "Tatars (without Kryashens)": 4750,
+   "Kryashens": 0,
+   "Russians": 58325,
+   "Chuvashes": 76,
+   "Udmurts": 21,
+   "Maris": 192,
+   "Mordvins": 41,
+   "Others": 1624,
+   "Not specified": 371
+  },
+  "majority": {"Russians": 58325}
+ },
+ "Bizhbulyaksky District": {
+  "population": 22134,
+  "ethnics": {
+   "Bashkirs": 4032,
+   "Tatars (without Kryashens)": 6642,
+   "Kryashens": 0,
+   "Russians": 2581,
+   "Chuvashes": 7670,
+   "Udmurts": 4,
+   "Maris": 8,
+   "Mordvins": 859,
+   "Others": 268,
+   "Not specified": 70
+  },
+  "majority": {"Chuvashes": 7670}
+ },
+ "Birsky District": {
+  "population": 61652,
+  "ethnics": {
+   "Bashkirs": 7708,
+   "Tatars (without Kryashens)": 9858,
+   "Kryashens": 0,
+   "Russians": 31594,
+   "Chuvashes": 56,
+   "Udmurts": 69,
+   "Maris": 11348,
+   "Mordvins": 14,
+   "Others": 625,
+   "Not specified": 380
+  },
+  "majority": {"Russians": 31594}
+ },
+ "Blagovarsky District": {
+  "population": 24699,
+  "ethnics": {
+   "Bashkirs": 12414,
+   "Tatars (without Kryashens)": 6200,
+   "Kryashens": 0,
+   "Russians": 5178,
+   "Chuvashes": 34,
+   "Udmurts": 9,
+   "Maris": 45,
+   "Mordvins": 7,
+   "Others": 742,
+   "Not specified": 70
+  },
+  "majority": {"Bashkirs": 12414}
+ },
+ "Blagoveshchensky District": {
+  "population": 49596,
+  "ethnics": {
+   "Bashkirs": 8809,
+   "Tatars (without Kryashens)": 7278,
+   "Kryashens": 0,
+   "Russians": 29795,
+   "Chuvashes": 142,
+   "Udmurts": 49,
+   "Maris": 2522,
+   "Mordvins": 24,
+   "Others": 745,
+   "Not specified": 232
+  },
+  "majority": {"Russians": 29795}
+ },
+ "Buzdyaksky District": {
+  "population": 26284,
+  "ethnics": {
+   "Bashkirs": 8872,
+   "Tatars (without Kryashens)": 14569,
+   "Kryashens": 0,
+   "Russians": 2294,
+   "Chuvashes": 78,
+   "Udmurts": 0,
+   "Maris": 43,
+   "Mordvins": 6,
+   "Others": 377,
+   "Not specified": 45
+  },
+  "majority": {"Tatars (without Kryashens)": 14569}
+ },
+ "Buraevsky District": {
+  "population": 21828,
+  "ethnics": {
+   "Bashkirs": 15277,
+   "Tatars (without Kryashens)": 4687,
+   "Kryashens": 0,
+   "Russians": 492,
+   "Chuvashes": 0,
+   "Udmurts": 811,
+   "Maris": 357,
+   "Mordvins": 0,
+   "Others": 139,
+   "Not specified": 65
+  },
+  "majority": {"Bashkirs": 15277}
+ },
+ "Burzyansky District": {
+  "population": 17582,
+  "ethnics": {
+   "Bashkirs": 17201,
+   "Tatars (without Kryashens)": 68,
+   "Kryashens": 0,
+   "Russians": 264,
+   "Chuvashes": 0,
+   "Udmurts": 0,
+   "Maris": 0,
+   "Mordvins": 0,
+   "Others": 38,
+   "Not specified": 11
+  },
+  "majority": {"Bashkirs": 17201}
+ },
+ "Gafuriysky District": {
+  "population": 30781,
+  "ethnics": {
+   "Bashkirs": 16234,
+   "Tatars (without Kryashens)": 5322,
+   "Kryashens": 0,
+   "Russians": 6924,
+   "Chuvashes": 1764,
+   "Udmurts": 0,
+   "Maris": 7,
+   "Mordvins": 13,
+   "Others": 414,
+   "Not specified": 103
+  },
+  "majority": {"Bashkirs": 16234}
+ },
+ "Davlekanovsky District": {
+  "population": 37147,
+  "ethnics": {
+   "Bashkirs": 13334,
+   "Tatars (without Kryashens)": 6748,
+   "Kryashens": 0,
+   "Russians": 14185,
+   "Chuvashes": 1202,
+   "Udmurts": 4,
+   "Maris": 26,
+   "Mordvins": 153,
+   "Others": 1326,
+   "Not specified": 169
+  },
+  "majority": {"Russians": 14185}
+ },
+ "Duvansky District": {
+  "population": 30942,
+  "ethnics": {
+   "Bashkirs": 6490,
+   "Tatars (without Kryashens)": 4022,
+   "Kryashens": 0,
+   "Russians": 19458,
+   "Chuvashes": 40,
+   "Udmurts": 10,
+   "Maris": 37,
+   "Mordvins": 293,
+   "Others": 417,
+   "Not specified": 175
+  },
+  "majority": {"Russians": 19458}
+ },
+ "Dyurtyulinsky District": {
+  "population": 60256,
+  "ethnics": {
+   "Bashkirs": 21082,
+   "Tatars (without Kryashens)": 29670,
+   "Kryashens": 0,
+   "Russians": 4481,
+   "Chuvashes": 54,
+   "Udmurts": 41,
+   "Maris": 2927,
+   "Mordvins": 7,
+   "Others": 540,
+   "Not specified": 1454
+  },
+  "majority": {"Tatars (without Kryashens)": 29670}
+ },
+ "Yermekeyevsky District": {
+  "population": 15259,
+  "ethnics": {
+   "Bashkirs": 4729,
+   "Tatars (without Kryashens)": 5483,
+   "Kryashens": 0,
+   "Russians": 1782,
+   "Chuvashes": 2069,
+   "Udmurts": 453,
+   "Maris": 13,
+   "Mordvins": 354,
+   "Others": 348,
+   "Not specified": 28
+  },
+  "majority": {"Tatars (without Kryashens)": 5483}
+ },
+ "Zianchurinsky District": {
+  "population": 24522,
+  "ethnics": {
+   "Bashkirs": 17690,
+   "Tatars (without Kryashens)": 2876,
+   "Kryashens": 0,
+   "Russians": 3578,
+   "Chuvashes": 109,
+   "Udmurts": 0,
+   "Maris": 0,
+   "Mordvins": 5,
+   "Others": 218,
+   "Not specified": 46
+  },
+  "majority": {"Bashkirs": 17690}
+ },
+ "Zilairsky District": {
+  "population": 15087,
+  "ethnics": {
+   "Bashkirs": 8844,
+   "Tatars (without Kryashens)": 406,
+   "Kryashens": 0,
+   "Russians": 5275,
+   "Chuvashes": 353,
+   "Udmurts": 13,
+   "Maris": 0,
+   "Mordvins": 0,
+   "Others": 165,
+   "Not specified": 31
+  },
+  "majority": {"Bashkirs": 8844}
+ },
+ "Iglinsky District": {
+  "population": 69594,
+  "ethnics": {
+   "Bashkirs": 22516,
+   "Tatars (without Kryashens)": 9618,
+   "Kryashens": 0,
+   "Russians": 30038,
+   "Chuvashes": 2092,
+   "Udmurts": 48,
+   "Maris": 583,
+   "Mordvins": 100,
+   "Others": 2628,
+   "Not specified": 1971
+  },
+  "majority": {"Russians": 30038}
+ },
+ "Ilishevsky District": {
+  "population": 31219,
+  "ethnics": {
+   "Bashkirs": 24496,
+   "Tatars (without Kryashens)": 5224,
+   "Kryashens": 0,
+   "Russians": 430,
+   "Chuvashes": 13,
+   "Udmurts": 157,
+   "Maris": 684,
+   "Mordvins": 0,
+   "Others": 160,
+   "Not specified": 55
+  },
+  "majority": {"Bashkirs": 24496}
+ },
+ "Ishimbaysky District": {
+  "population": 85483,
+  "ethnics": {
+   "Bashkirs": 37669,
+   "Tatars (without Kryashens)": 10343,
+   "Kryashens": 0,
+   "Russians": 34313,
+   "Chuvashes": 1288,
+   "Udmurts": 13,
+   "Maris": 42,
+   "Mordvins": 84,
+   "Others": 1093,
+   "Not specified": 638
+  },
+  "majority": {"Bashkirs": 37669}
+ },
+ "Kaltasinsky District": {
+  "population": 22168,
+  "ethnics": {
+   "Bashkirs": 2755,
+   "Tatars (without Kryashens)": 3448,
+   "Kryashens": 0,
+   "Russians": 4652,
+   "Chuvashes": 7,
+   "Udmurts": 1891,
+   "Maris": 9153,
+   "Mordvins": 0,
+   "Others": 147,
+   "Not specified": 115
+  },
+  "majority": {"Maris": 9153}
+ },
+ "Karaidelsky District": {
+  "population": 24225,
+  "ethnics": {
+   "Bashkirs": 11990,
+   "Tatars (without Kryashens)": 5719,
+   "Kryashens": 0,
+   "Russians": 5049,
+   "Chuvashes": 18,
+   "Udmurts": 12,
+   "Maris": 1165,
+   "Mordvins": 0,
+   "Others": 205,
+   "Not specified": 67
+  },
+  "majority": {"Bashkirs": 11990}
+ },
+ "Karmaskalinsky District": {
+  "population": 52715,
+  "ethnics": {
+   "Bashkirs": 23676,
+   "Tatars (without Kryashens)": 14757,
+   "Kryashens": 0,
+   "Russians": 8779,
+   "Chuvashes": 4047,
+   "Udmurts": 0,
+   "Maris": 41,
+   "Mordvins": 346,
+   "Others": 846,
+   "Not specified": 223
+  },
+  "majority": {"Bashkirs": 23676}
+ },
+ "Kiginsky District": {
+  "population": 16905,
+  "ethnics": {
+   "Bashkirs": 6652,
+   "Tatars (without Kryashens)": 8922,
+   "Kryashens": 0,
+   "Russians": 1061,
+   "Chuvashes": 6,
+   "Udmurts": 0,
+   "Maris": 17,
+   "Mordvins": 0,
+   "Others": 193,
+   "Not specified": 54
+  },
+  "majority": {"Tatars (without Kryashens)": 8922}
+ },
+ "Krasnokamsky District": {
+  "population": 26145,
+  "ethnics": {
+   "Bashkirs": 8241,
+   "Tatars (without Kryashens)": 5986,
+   "Kryashens": 0,
+   "Russians": 4600,
+   "Chuvashes": 32,
+   "Udmurts": 76,
+   "Maris": 6757,
+   "Mordvins": 0,
+   "Others": 268,
+   "Not specified": 185
+  },
+  "majority": {"Bashkirs": 8241}
+ },
+ "Kugarchinsky District": {
+  "population": 27489,
+  "ethnics": {
+   "Bashkirs": 16218,
+   "Tatars (without Kryashens)": 2800,
+   "Kryashens": 0,
+   "Russians": 7898,
+   "Chuvashes": 169,
+   "Udmurts": 4,
+   "Maris": 10,
+   "Mordvins": 48,
+   "Others": 250,
+   "Not specified": 92
+  },
+  "majority": {"Bashkirs": 16218}
+ },
+ "Kushnarenkovsky District": {
+  "population": 27210,
+  "ethnics": {
+   "Bashkirs": 9527,
+   "Tatars (without Kryashens)": 12029,
+   "Kryashens": 0,
+   "Russians": 4724,
+   "Chuvashes": 31,
+   "Udmurts": 214,
+   "Maris": 43,
+   "Mordvins": 6,
+   "Others": 557,
+   "Not specified": 79
+  },
+  "majority": {"Tatars (without Kryashens)": 12029}
+ },
+ "Kuyurgazinsky District": {
+  "population": 21254,
+  "ethnics": {
+   "Bashkirs": 9744,
+   "Tatars (without Kryashens)": 2680,
+   "Kryashens": 0,
+   "Russians": 7213,
+   "Chuvashes": 1184,
+   "Udmurts": 0,
+   "Maris": 0,
+   "Mordvins": 15,
+   "Others": 355,
+   "Not specified": 63
+  },
+  "majority": {"Bashkirs": 9744}
+ },
+ "Meleuzovsky District": {
+  "population": 81876,
+  "ethnics": {
+   "Bashkirs": 26811,
+   "Tatars (without Kryashens)": 11114,
+   "Kryashens": 0,
+   "Russians": 38850,
+   "Chuvashes": 1856,
+   "Udmurts": 13,
+   "Maris": 34,
+   "Mordvins": 168,
+   "Others": 2227,
+   "Not specified": 803
+  },
+  "majority": {"Russians": 38850}
+ },
+ "Mechetlinsky District": {
+  "population": 22633,
+  "ethnics": {
+   "Bashkirs": 14781,
+   "Tatars (without Kryashens)": 3782,
+   "Kryashens": 0,
+   "Russians": 3823,
+   "Chuvashes": 6,
+   "Udmurts": 0,
+   "Maris": 15,
+   "Mordvins": 0,
+   "Others": 157,
+   "Not specified": 69
+  },
+  "majority": {"Bashkirs": 14781}
+ },
+ "Mishkinsky District": {
+  "population": 21987,
+  "ethnics": {
+   "Bashkirs": 1126,
+   "Tatars (without Kryashens)": 3265,
+   "Kryashens": 0,
+   "Russians": 1506,
+   "Chuvashes": 23,
+   "Udmurts": 6,
+   "Maris": 14618,
+   "Mordvins": 0,
+   "Others": 584,
+   "Not specified": 859
+  },
+  "majority": {"Maris": 14618}
+ },
+ "Miyakinsky District": {
+  "population": 24272,
+  "ethnics": {
+   "Bashkirs": 10557,
+   "Tatars (without Kryashens)": 9498,
+   "Kryashens": 0,
+   "Russians": 1697,
+   "Chuvashes": 2102,
+   "Udmurts": 0,
+   "Maris": 9,
+   "Mordvins": 6,
+   "Others": 313,
+   "Not specified": 90
+  },
+  "majority": {"Bashkirs": 10557}
+ },
+ "Nurimanovsky District": {
+  "population": 20523,
+  "ethnics": {
+   "Bashkirs": 7825,
+   "Tatars (without Kryashens)": 5105,
+   "Kryashens": 0,
+   "Russians": 5386,
+   "Chuvashes": 42,
+   "Udmurts": 0,
+   "Maris": 1807,
+   "Mordvins": 0,
+   "Others": 256,
+   "Not specified": 102
+  },
+  "majority": {"Bashkirs": 7825}
+ },
+ "Salavatsky District": {
+  "population": 24273,
+  "ethnics": {
+   "Bashkirs": 16855,
+   "Tatars (without Kryashens)": 4593,
+   "Kryashens": 0,
+   "Russians": 2510,
+   "Chuvashes": 16,
+   "Udmurts": 4,
+   "Maris": 21,
+   "Mordvins": 0,
+   "Others": 201,
+   "Not specified": 73
+  },
+  "majority": {"Bashkirs": 16855}
+ },
+ "Sterlibashevsky District": {
+  "population": 17369,
+  "ethnics": {
+   "Bashkirs": 6081,
+   "Tatars (without Kryashens)": 9547,
+   "Kryashens": 0,
+   "Russians": 1181,
+   "Chuvashes": 345,
+   "Udmurts": 0,
+   "Maris": 0,
+   "Mordvins": 22,
+   "Others": 158,
+   "Not specified": 35
+  },
+  "majority": {"Tatars (without Kryashens)": 9547}
+ },
+ "Sterlitamaksky District": {
+  "population": 48044,
+  "ethnics": {
+   "Bashkirs": 11847,
+   "Tatars (without Kryashens)": 11062,
+   "Kryashens": 0,
+   "Russians": 18983,
+   "Chuvashes": 3611,
+   "Udmurts": 14,
+   "Maris": 49,
+   "Mordvins": 648,
+   "Others": 1377,
+   "Not specified": 453
+  },
+  "majority": {"Russians": 18983}
+ },
+ "Tatyshlinsky District": {
+  "population": 21718,
+  "ethnics": {
+   "Bashkirs": 15070,
+   "Tatars (without Kryashens)": 1476,
+   "Kryashens": 0,
+   "Russians": 425,
+   "Chuvashes": 0,
+   "Udmurts": 4392,
+   "Maris": 230,
+   "Mordvins": 0,
+   "Others": 75,
+   "Not specified": 50
+  },
+  "majority": {"Bashkirs": 15070}
+ },
+ "Tuymazinsky District": {
+  "population": 131728,
+  "ethnics": {
+   "Bashkirs": 50254,
+   "Tatars (without Kryashens)": 46983,
+   "Kryashens": 0,
+   "Russians": 29360,
+   "Chuvashes": 1294,
+   "Udmurts": 19,
+   "Maris": 1182,
+   "Mordvins": 101,
+   "Others": 1872,
+   "Not specified": 663
+  },
+  "majority": {"Bashkirs": 50254}
+ },
+ "Ufimsky District": {
+  "population": 111237,
+  "ethnics": {
+   "Bashkirs": 24069,
+   "Tatars (without Kryashens)": 32201,
+   "Kryashens": 0,
+   "Russians": 44868,
+   "Chuvashes": 795,
+   "Udmurts": 39,
+   "Maris": 387,
+   "Mordvins": 156,
+   "Others": 2458,
+   "Not specified": 6264
+  },
+  "majority": {"Russians": 44868}
+ },
+ "Uchalinsky District": {
+  "population": 70171,
+  "ethnics": {
+   "Bashkirs": 48021,
+   "Tatars (without Kryashens)": 8211,
+   "Kryashens": 0,
+   "Russians": 12649,
+   "Chuvashes": 53,
+   "Udmurts": 12,
+   "Maris": 31,
+   "Mordvins": 17,
+   "Others": 843,
+   "Not specified": 334
+  },
+  "majority": {"Bashkirs": 48021}
+ },
+ "Fyodorovsky District": {
+  "population": 16234,
+  "ethnics": {
+   "Bashkirs": 3536,
+   "Tatars (without Kryashens)": 5159,
+   "Kryashens": 0,
+   "Russians": 3977,
+   "Chuvashes": 1775,
+   "Udmurts": 0,
+   "Maris": 5,
+   "Mordvins": 1544,
+   "Others": 197,
+   "Not specified": 41
+  },
+  "majority": {"Tatars (without Kryashens)": 5159}
+ },
+ "Khaybullinsky District": {
+  "population": 30705,
+  "ethnics": {
+   "Bashkirs": 25394,
+   "Tatars (without Kryashens)": 379,
+   "Kryashens": 0,
+   "Russians": 4446,
+   "Chuvashes": 132,
+   "Udmurts": 11,
+   "Maris": 13,
+   "Mordvins": 19,
+   "Others": 229,
+   "Not specified": 82
+  },
+  "majority": {"Bashkirs": 25394}
+ },
+ "Chekmagushevsky District": {
+  "population": 28631,
+  "ethnics": {
+   "Bashkirs": 9943,
+   "Tatars (without Kryashens)": 16720,
+   "Kryashens": 0,
+   "Russians": 758,
+   "Chuvashes": 740,
+   "Udmurts": 0,
+   "Maris": 128,
+   "Mordvins": 0,
+   "Others": 261,
+   "Not specified": 81
+  },
+  "majority": {"Tatars (without Kryashens)": 16720}
+ },
+ "Chishminsky District": {
+  "population": 51295,
+  "ethnics": {
+   "Bashkirs": 10916,
+   "Tatars (without Kryashens)": 25548,
+   "Kryashens": 0,
+   "Russians": 12468,
+   "Chuvashes": 135,
+   "Udmurts": 12,
+   "Maris": 51,
+   "Mordvins": 502,
+   "Others": 1172,
+   "Not specified": 491
+  },
+  "majority": {"Tatars (without Kryashens)": 25548}
+ },
+ "Sharansky District": {
+  "population": 19795,
+  "ethnics": {
+   "Bashkirs": 4509,
+   "Tatars (without Kryashens)": 7105,
+   "Kryashens": 0,
+   "Russians": 2712,
+   "Chuvashes": 1786,
+   "Udmurts": 0,
+   "Maris": 3315,
+   "Mordvins": 7,
+   "Others": 279,
+   "Not specified": 82
+  },
+  "majority": {"Tatars (without Kryashens)": 7105}
+ },
+ "Yanaulsky District": {
+  "population": 43593,
+  "ethnics": {
+   "Bashkirs": 19261,
+   "Tatars (without Kryashens)": 10595,
+   "Kryashens": 0,
+   "Russians": 5011,
+   "Chuvashes": 25,
+   "Udmurts": 5627,
+   "Maris": 2473,
+   "Mordvins": 0,
+   "Others": 347,
+   "Not specified": 254
+  },
+  "majority": {"Bashkirs": 19261}
+ },
+ "Ufa City": {
+  "population": 1167775,
+  "ethnics": {
+   "Bashkirs": 233128,
+   "Tatars (without Kryashens)": 308319,
+   "Kryashens": 62,
+   "Russians": 557492,
+   "Chuvashes": 5818,
+   "Udmurts": 502,
+   "Maris": 5561,
+   "Mordvins": 931,
+   "Others": 28806,
+   "Not specified": 27156
+  },
+  "majority": {"Russians": 557492}
+ },
+ "Agidel City": {
+  "population": 14219,
+  "ethnics": {
+   "Bashkirs": 3917,
+   "Tatars (without Kryashens)": 6502,
+   "Kryashens": 0,
+   "Russians": 2799,
+   "Chuvashes": 72,
+   "Udmurts": 148,
+   "Maris": 496,
+   "Mordvins": 16,
+   "Others": 160,
+   "Not specified": 109
+  },
+  "majority": {"Tatars (without Kryashens)": 6502}
+ },
+ "Kumertau City": {
+  "population": 61933,
+  "ethnics": {
+   "Bashkirs": 12745,
+   "Tatars (without Kryashens)": 6035,
+   "Kryashens": 0,
+   "Russians": 39066,
+   "Chuvashes": 1491,
+   "Udmurts": 15,
+   "Maris": 22,
+   "Mordvins": 126,
+   "Others": 1263,
+   "Not specified": 1170
+  },
+  "majority": {"Russians": 39066}
+ },
+ "Neftekamsk City": {
+  "population": 142879,
+  "ethnics": {
+   "Bashkirs": 37214,
+   "Tatars (without Kryashens)": 45057,
+   "Kryashens": 0,
+   "Russians": 41029,
+   "Chuvashes": 166,
+   "Udmurts": 1691,
+   "Maris": 13799,
+   "Mordvins": 55,
+   "Others": 1642,
+   "Not specified": 2226
+  },
+  "majority": {"Tatars (without Kryashens)": 45057}
+ },
+ "Oktyabrsky City": {
+  "population": 115557,
+  "ethnics": {
+   "Bashkirs": 16054,
+   "Tatars (without Kryashens)": 43044,
+   "Kryashens": 0,
+   "Russians": 47313,
+   "Chuvashes": 1351,
+   "Udmurts": 88,
+   "Maris": 953,
+   "Mordvins": 379,
+   "Others": 3436,
+   "Not specified": 2939
+  },
+  "majority": {"Russians": 47313}
+ },
+ "Salavat City": {
+  "population": 148575,
+  "ethnics": {
+   "Bashkirs": 35621,
+   "Tatars (without Kryashens)": 28270,
+   "Kryashens": 0,
+   "Russians": 75223,
+   "Chuvashes": 2121,
+   "Udmurts": 123,
+   "Maris": 203,
+   "Mordvins": 456,
+   "Others": 2768,
+   "Not specified": 3790
+  },
+  "majority": {"Russians": 75223}
+ },
+ "Sibay City": {
+  "population": 57140,
+  "ethnics": {
+   "Bashkirs": 32634,
+   "Tatars (without Kryashens)": 2689,
+   "Kryashens": 0,
+   "Russians": 18799,
+   "Chuvashes": 97,
+   "Udmurts": 11,
+   "Maris": 21,
+   "Mordvins": 27,
+   "Others": 1088,
+   "Not specified": 1774
+  },
+  "majority": {"Bashkirs": 32634}
+ },
+ "Sterlitamak City": {
+  "population": 277410,
+  "ethnics": {
+   "Bashkirs": 49846,
+   "Tatars (without Kryashens)": 59713,
+   "Kryashens": 0,
+   "Russians": 142153,
+   "Chuvashes": 9998,
+   "Udmurts": 42,
+   "Maris": 199,
+   "Mordvins": 1719,
+   "Others": 6807,
+   "Not specified": 6933
+  },
+  "majority": {"Russians": 142153}
+ },
+ "Mezhgorye City": { 
+  "population": 15697,
+  "ethnics": {
+   "Bashkirs": 5176,
+   "Tatars (without Kryashens)": 752,
+   "Kryashens": 118,
+   "Russians": 9013,
+   "Chuvashes": 47,
+   "Udmurts": 28,
+   "Maris": 29,
+   "Mordvins": 48,
+   "Others": 311,
+   "Not specified": 175
+  },
+  "majority": {"Russians": 9013}
+ }
+}
