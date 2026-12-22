@@ -54,6 +54,8 @@ svg{
     border-radius: 10px;
     background-color: white;
     position: absolute;
+    width: max-content;
+    max-width: 260px;
     padding: 5px ;
     pointer-events: none;
     
@@ -74,11 +76,11 @@ path{
 }
 
 .legend_div{
-    height: 25px;
-    width: 25px;
+    height: 18px;
+    width: 18px;
     border-radius: 3px;
     border: solid gray 2px;
-    margin: 9px 17.5px;
+    margin: 6px 13px;
     
     
 
@@ -86,7 +88,7 @@ path{
 #legend{
     border: solid yellow;
     width: auto;
-    height: 50px;
+    height: 34px;
     display: flex;
     flex-direction: row;
     
@@ -101,16 +103,17 @@ path{
 #numbers{
     border: solid yellow;
     width: auto;
-    height: 50px;
+    height: 34px;
     display: flex;
     flex-direction: row;
     
 }
 
 .legend_num{
-    font-size: 1rem;
-    
-    margin: 0 10px;
+    font-size: 0.8rem;
+    width: 44px;
+    text-align: center;
+    margin: 0;
     
     
 
@@ -126,3 +129,14 @@ label{
 input{
    margin: 7px 5px;
 }
+
+.city{
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border: solid rgb(28, 28, 28) 2px;
+    border-radius: 4px;
+    background-color: white;
+    transform: translate(-50%, -50%);
+}
+ 

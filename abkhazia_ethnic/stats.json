@@ -1,0 +1,246 @@
+{
+  "1989": {
+    "Tkvarcheli City": {
+      "population": 21744,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 5086,
+        "Russians": 5321,
+        "Ukrainians": 773,
+        "Armenians": 337,
+        "Abkhazians": 9202,
+        "Greeks": 139,
+        "Others": 886
+      },
+      "majority": {
+        "Abkhazians": 9202
+      }
+    },
+    "Gagra District": {
+      "population": 77079,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 21575,
+        "Russians": 18690,
+        "Ukrainians": 2899,
+        "Armenians": 22854,
+        "Abkhazians": 7028,
+        "Greeks": 890,
+        "Others": 3143
+      },
+      "majority": {
+        "Armenians": 22854
+      }
+    },
+    "Gali District": {
+      "population": 79688,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 74712,
+        "Russians": 2480,
+        "Ukrainians": 600,
+        "Armenians": 530,
+        "Abkhazians": 627,
+        "Greeks": 224,
+        "Others": 515
+      },
+      "majority": {
+        "Georgians (including Mingrelians and Svans)": 74712
+      }
+    },
+    "Gudauta District": {
+      "population": 57534,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 7699,
+        "Russians": 7741,
+        "Ukrainians": 1059,
+        "Armenians": 8857,
+        "Abkhazians": 30541,
+        "Greeks": 601,
+        "Others": 1036
+      },
+      "majority": {
+        "Abkhazians": 30541
+      }
+    },
+    "Gulripshi District": {
+      "population": 54962,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 29014,
+        "Russians": 7646,
+        "Ukrainians": 954,
+        "Armenians": 13878,
+        "Abkhazians": 1311,
+        "Greeks": 1093,
+        "Others": 1066
+      },
+      "majority": {
+        "Georgians (including Mingrelians and Svans)": 29014
+      }
+    },
+    "Ochamchire District": {
+      "population": 75388,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 34800,
+        "Russians": 4439,
+        "Ukrainians": 897,
+        "Armenians": 6226,
+        "Abkhazians": 27640,
+        "Greeks": 232,
+        "Others": 1154
+      },
+      "majority": {
+        "Georgians (including Mingrelians and Svans)": 34800
+      }
+    },
+    "Sokhumi District": {
+      "population": 39516,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 17526,
+        "Russians": 2858,
+        "Ukrainians": 472,
+        "Armenians": 11617,
+        "Abkhazians": 1996,
+        "Greeks": 4130,
+        "Others": 917
+      },
+      "majority": {
+        "Georgians (including Mingrelians and Svans)": 17526
+      }
+    },
+    "Sokhumi City": {
+      "population": 119150,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 49460,
+        "Russians": 25739,
+        "Ukrainians": 4001,
+        "Armenians": 12242,
+        "Abkhazians": 14922,
+        "Greeks": 7355,
+        "Others": 5431
+      },
+      "majority": {
+        "Georgians (including Mingrelians and Svans)": 49460
+      }
+    }
+  },
+  "2011": {
+    "Gagra District": {
+      "population": 40217,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 1003,
+        "Russians": 6334,
+        "Ukrainians": 529,
+        "Armenians": 15422,
+        "Abkhazians": 15482,
+        "Greeks": 259,
+        "Others": 1188
+      },
+      "majority": {
+        "Abkhazians": 15482
+      }
+    },
+    "Gudauta District": {
+      "population": 36775,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 506,
+        "Russians": 1838,
+        "Ukrainians": 135,
+        "Armenians": 3667,
+        "Abkhazians": 30125,
+        "Greeks": 117,
+        "Others": 387
+      },
+      "majority": {
+        "Abkhazians": 30125
+      }
+    },
+    "Sokhumi District": {
+      "population": 11531,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 235,
+        "Russians": 864,
+        "Ukrainians": 58,
+        "Armenians": 6467,
+        "Abkhazians": 3505,
+        "Greeks": 147,
+        "Others": 255
+      },
+      "majority": {
+        "Armenians": 6467
+      }
+    },
+    "Gulripshi District": {
+      "population": 18032,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 833,
+        "Russians": 2048,
+        "Ukrainians": 162,
+        "Armenians": 8430,
+        "Abkhazians": 6057,
+        "Greeks": 125,
+        "Others": 377
+      },
+      "majority": {
+        "Armenians": 8430
+      }
+    },
+    "Ochamchire District": {
+      "population": 24868,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 2367,
+        "Russians": 967,
+        "Ukrainians": 74,
+        "Armenians": 1647,
+        "Abkhazians": 19328,
+        "Greeks": 58,
+        "Others": 427
+      },
+      "majority": {
+        "Abkhazians": 19328
+      }
+    },
+    "Tkvarcheli District": {
+      "population": 16012,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 9987,
+        "Russians": 537,
+        "Ukrainians": 67,
+        "Armenians": 56,
+        "Abkhazians": 5128,
+        "Greeks": 20,
+        "Others": 217
+      },
+      "majority": {
+        "Georgians (including Mingrelians and Svans)": 9987
+      }
+    },
+    "Gali District": {
+      "population": 30356,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 29813,
+        "Russians": 188,
+        "Ukrainians": 21,
+        "Armenians": 26,
+        "Abkhazians": 208,
+        "Greeks": 11,
+        "Others": 89
+      },
+      "majority": {
+        "Georgians (including Mingrelians and Svans)": 29813
+      }
+    },
+    "Sokhumi City": {
+      "population": 62914,
+      "ethnics": {
+        "Georgians (including Mingrelians and Svans)": 1755,
+        "Russians": 9288,
+        "Ukrainians": 697,
+        "Armenians": 6192,
+        "Abkhazians": 42342,
+        "Greeks": 645,
+        "Others": 1995
+      },
+      "majority": {
+        "Abkhazians": 42342
+      }
+    }
+  }
+}
