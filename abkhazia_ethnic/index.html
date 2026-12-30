@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Ethnic evolution of Abkhazia, 1989-2011</title>
+        <meta charset="utf-8">
+<title>Ethnic map of Abkhazia</title>
         <link rel="stylesheet" href="style.css">
 
     </head>
     <body>
-            <header>
-
+<header><a class="brand" href="../">Ethnic Landscape</a><a class="home-link" href="../"><button>Home</button></a></header>
             </header>
 
             <main>
                 <section id="select">
-                    <h3>Select what you want to see</h3> <br>
-                    <input type="radio" id="none radio" name="ethnic" onclick="noneRadio()"><label>Population by subdivision (hover to see details)</label><br>
+                    <h3>Hover over a district to see figures and details</h3> <br>
+                    <input type="radio" id="none radio" name="ethnic" onclick="noneRadio()"><label>Population by district</label><br>
                     <input type="radio" name="ethnic" onclick="changeEthnic('Abkhazians')"><label>Abkhazians</label><br>
                     <input type="radio" name="ethnic" onclick="changeEthnic('Georgians (including Mingrelians and Svans)')"><label>Georgians (including Mingrelians and Svans)</label><br>
                     <input type="radio" name="ethnic" onclick="changeEthnic('Armenians')"><label>Armenians</label><br>
@@ -22,10 +22,11 @@
                     <input type="radio" name="ethnic" onclick="changeEthnic('Greeks')"><label>Greeks</label><br>
                     <input type="radio" name="ethnic" onclick="changeEthnic('Others')"><label>Others</label><br>
                     <br>
-                    <input type="radio" id="majority radio" name="ethnic" onclick="funcmajority()"><label>Most important ethnic group by subdivision</label><br>
+                    <input type="radio" id="majority radio" name="ethnic" onclick="funcmajority()"><label>Largest ethnic group by district</label><br>
                 </section>
 
                 <div style="flex:1; display:flex; flex-direction:column; align-items:center;">
+<div class="title"><h2>Abkhazia, population by ethnic group</h2></div>
 <div style="display:flex; flex-direction:row; justify-content:center; align-items:flex-start; width:100%;">
 <section id="map2" style="flex:0 1 42%; margin:10px; position:relative; display:flex; flex-direction:column; border:solid red;">
 
@@ -97,15 +98,15 @@
                                 <p class="legend_num">> 90%</p>
 
                             </div>
+<p class="src">Sources: population censuses, 1989 and 2011</p>
+<a class="btn" href="method.html">Click to see sources and methodology</a>
 
                         </div>
 </div>
 
             </main>
 
-            <footer>
-
-            </footer>
+        <footer><a >Contact me at : "knowrangutanpro@gmail.com" </a><span>Alec Le Boulicaut</span></footer>
             <script src="script.js"></script>
     </body>
 </html>

@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;700&display=swap');
 *{
     margin: 0;
     padding: 0;
@@ -70,3 +71,22 @@ footer{
     display: flex;
     justify-content: space-around;
 }
+/* Ethnic Landscape */
+body,input,.brand{font-family:'EB Garamond',Georgia,serif}
+body{height:auto;min-height:100vh}
+header,main,footer{border:none}
+header{height:auto;min-height:70px;flex-shrink:0;display:flex;align-items:center;border-bottom:1px solid #666}
+footer{height:auto;min-height:56px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;border-top:1px solid #666}
+footer a{color:#000}
+.brand{color:#000;font-size:2rem;font-weight:bold;text-decoration:none}
+header{padding:0 6vw;background:#fff}
+footer{background:#fff}
+main{padding:40px 6vw 56px}
+main h1{margin:0 0 40px}
+main h2{margin:0 0 18px;font-size:1.3rem}
+main section,#republics{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:64px;margin:0 0 48px}
+main section:last-of-type{margin-bottom:0}
+.cards{transition:transform .15s}
+.cards:hover{transform:translateY(-6px);box-shadow:4px 4px 9px #383737}
+.cards h3{text-align:center;padding:0 12px}
+.cards p{margin-top:18px;font-size:17px;color:#555}

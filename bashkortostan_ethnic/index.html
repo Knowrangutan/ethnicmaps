@@ -1,19 +1,18 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Ethnic map Bashkortostan</title>
+        <meta charset="utf-8">
+<title>Ethnic map of Bashkortostan</title>
         <link rel="stylesheet" href="style.css">
 
     </head>
     <body>
-            <header>
-
-            </header>
+<header><a class="brand" href="../">Ethnic Landscape</a><a class="home-link" href="../"><button>Home</button></a></header>            </header>
 
             <main>
                 <section id="select">
-                    <h3>Select what you want to see</h3> <br>
-                    <input type="radio" id="none radio" name="ethnic" onclick="noneRadio()"><label>Population by subdivision (hover to see details)</label><br>
+                    <h3>Hover over a district to see figures and details</h3> <br>
+                    <input type="radio" id="none radio" name="ethnic" onclick="noneRadio()"><label>Population by district</label><br>
                     <input type="radio" name="ethnic" onclick="changeEthnic('Bashkirs')"><label>Bashkirs</label><br>
                     <input type="radio" name="ethnic" onclick="changeEthnic('Tatars (without Kryashens)')"><label>Tatars (without Kryashens)</label><br>
                     <input type="radio" name="ethnic"onclick="changeEthnic('Kryashens')"><label>Kryashens</label><br>
@@ -25,12 +24,13 @@
                     <input type="radio" name="ethnic"onclick="changeEthnic('Others')"><label>Others</label><br>
                     <input type="radio" name="ethnic"onclick="changeEthnic('Not specified')"><label>Ethnic group not specified</label><br>
                     <br>
-                    <input type="radio" id="majority radio" name="ethnic" onclick="funcmajority()"><label>Most important ethnic group by subdivision</label><br>
+                    <input type="radio" id="majority radio" name="ethnic" onclick="funcmajority()"><label>Largest ethnic group by district</label><br>
 
                     
                 </section>
 
                 <section id="map">
+<div class="title"><h2>Bashkortostan, population by ethnic group</h2></div>
 
 
 <svg
@@ -205,6 +205,8 @@
                                 <p class="legend_num">> 90%</p>
 
                             </div>
+<p class="src">Source: All-Russian Population Census, 2021</p>
+<a class="btn" href="method.html">Click to see sources and methodology</a>
 
                         </div>
 
@@ -216,9 +218,7 @@
 
             </main>
 
-            <footer>
-
-            </footer>
+        <footer><a >Contact me at : "knowrangutanpro@gmail.com" </a><span>Alec Le Boulicaut</span></footer>
             <script src="script.js"></script>
     </body>
 </html>

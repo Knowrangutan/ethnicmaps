@@ -1,39 +1,19 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>A completer</title>
+        <meta charset="utf-8">
+<title>Ethnic map of Kazakhstan</title>
         <link rel="stylesheet" href="kem.css">
 
     </head>
 
     <body>
 
-        <header>
-
-        </header>
+<header><a class="brand" href="../">Ethnic Landscape</a><a class="home-link" href="../"><button>Home</button></a></header>        </header>
         <main>
-            <div id="methodology-div">
-            <h4>Methodology</h4>
-                <p>All Datas are from the official 2020 census of Kazakhstan, compiled in an <a href="/census.xlsx">excel sheet </a>(sheet 2.1).</p>
-                <p>You can find this same excel sheet on the <a href="https://stat.gov.kz/en/national/2021/">official website of Kazakhstan</a> (click on "National composition, religion and language proficiency in the Republic of Kazakhstan").</p>
-                <br>
-                <br>
-                <p>It is important to note that : </p>
-                <ul >
-                
-                    <li>Since the census was carried out in 2020, before the may 2022 administrative redistricting, the map chosen will be an administrative map showing the 2020 regions.</li>
-                    <li>- I choose which ethnics minorities to represent on the map with the following criteria: the only minorities that will be
-                    represented are those that represent at least <strong>3% of one region</strong>. 
-                    It means that some minorities such as Tatars, Koreans,non-specified and other, despite being more numerous than Dungans are not represented.</li>
-                </ul>
-                
-
-
-
-            
-            </div>
-
-            <section id="map-section">
+            <div class="kz"><div class="title"><h2>Kazakhstan, population by ethnic group</h2></div>
+<p class="hint">Hover over a region to see figures and details</p>
+<section id="map-section">
 
                 <section id="map-legend">
                     <div id="main-filters">
@@ -41,7 +21,7 @@
                     </div>
 
                     <div id="ethnic-filters">
-                        <input type="radio" id="none-radio" name="ethnic"name="ethnic" onclick="clearMap(), hideLegend()" checked> <label>Population by subdivision</label>
+                        <input type="radio" id="none-radio" name="ethnic"name="ethnic" onclick="clearMap(), hideLegend()" checked> <label>Population by region</label>
                         <input type="radio" name="ethnic" onclick="colorMap('Kazakhs'), drawLegend('Kazakhs')"> <label>Kazakhs</label>
                         <input type="radio" name="ethnic" onclick="colorMap('Russians'), drawLegend('Russians')"> <label>Russians</label>
                         <input type="radio" name="ethnic" onclick="colorMap('Uzbeks'), drawLegend('Uzbeks')"> <label>Uzbeks</label>
@@ -177,11 +157,11 @@
             </section>
             
 
-        </main>
+        <p class="src">Source: Kazakhstan national census, 2021</p>
+<a class="btn" href="method.html">Click to see sources and methodology</a></div>
+</main>
 
-        <footer>
-
-        </footer>
+        <footer><a >Contact me at : "knowrangutanpro@gmail.com" </a><span>Alec Le Boulicaut</span></footer>
 
 
 
